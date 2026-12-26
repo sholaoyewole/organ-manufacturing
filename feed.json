@@ -1,1 +1,680 @@
-{"checked":null,"items":[]}
+{
+  "checked": "2026-12-26",
+  "items": [
+    {
+      "id": "10.64898/2026.10.01.756000",
+      "title": "Regulatory hypermethylation and DNMT3B-linked venetoclax resistance in CBFA2T3-GLIS2 pediatric AML",
+      "journal": "bioRxiv",
+      "date": "2026-12-25",
+      "type": "Preprint \u00b7 not peer reviewed",
+      "url": "https://doi.org/10.64898/2026.10.01.756000",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1021/jasms.6c00394",
+      "title": "High-Resolution MRT-TOF Mass Spectrometry Enables Simultaneous Carbon and Nitrogen Tracing in Stable Isotope Resolved Metabolomics.",
+      "journal": "",
+      "date": "2026-12-25",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241339/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1158/1535-7163.mct-26-0243",
+      "title": "Genomic clustering identifies an aggressive subset of myxofibrosarcoma and undifferentiated pleomorphic sarcoma sensitive to combined mTOR and MEK inhibition.",
+      "journal": "",
+      "date": "2026-12-25",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240934/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1016/j.bbagrm.2026.195207",
+      "title": "The molecular mechanism of LDHA-lactate-NDRG1 signaling axis regulating EMT and vasculogenic mimicry in non-small cell lung cancer.",
+      "journal": "",
+      "date": "2026-12-24",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240661/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1016/j.phrs.2026.109860",
+      "title": "Targeting the MYOD1-ODC1 axis with DFMO depletes polyamines and enhances the response to ionizing radiation in fusion-negative rhabdomyosarcoma.",
+      "journal": "",
+      "date": "2026-12-24",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240675/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1016/j.ajt.2026.12.015",
+      "title": "Spermidine increases thymic cellularity and improves anti-CD45RB/anti-CD40L-induced islet allograft survival in aged mice.",
+      "journal": "",
+      "date": "2026-12-24",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240864/",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1002/marc.70501",
+      "title": "Multifunctional Catechol-Modified Chitosan/Mg-Doped Bioglass Nanoparticles Composite Hydrogels for Bone Application.",
+      "journal": "",
+      "date": "2026-12-24",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237425/",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1080/15384047.2026.2763203",
+      "title": "Mulberry (&lt;i&gt;Morus alba&lt;/i&gt; L.) derived bioactive flavonoid Kuwanon H inhibits gastric cancer proliferation and induces apoptosis via targeting the FBXW7/c-Myc axis.",
+      "journal": "",
+      "date": "2026-12-24",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239725/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1369/00221554261507131",
+      "title": "From Cell Repopulation to Chondrogenesis: A Decellularized Meniscus Biomaterial as a Chondroconductive Scaffold for Cartilage Regeneration.",
+      "journal": "",
+      "date": "2026-12-24",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237397/",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1016/j.jhazmat.2026.144615",
+      "title": "Exposomic profiling identifies perfluoroalkyl substances associated with bladder cancer and implicates mitochondrial ATP synthase subunits in PFOA-promoted progression.",
+      "journal": "",
+      "date": "2026-12-24",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240412/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1016/j.bcp.2026.118757",
+      "title": "Chaetoglobosin A induces ROS-mediated mitochondrial apoptosis in osteosarcoma cells by suppressing a novel CCL2/EDN1 axis.",
+      "journal": "",
+      "date": "2026-12-24",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240706/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1021/acsbiomaterials.6c01953",
+      "title": "Bioinks Formed by the Self-Assembly of Acetylated Chitosan via a pH-Assisted Mechanism.",
+      "journal": "",
+      "date": "2026-12-24",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237247/",
+      "topic": "3D bioprinting"
+    },
+    {
+      "id": "10.1016/j.actbio.2026.12.055",
+      "title": "Sustainable Corneal Bioprinting with an Entirely Biobased Photoinitiation System.",
+      "journal": "",
+      "date": "2026-12-23",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234256/",
+      "topic": "3D bioprinting"
+    },
+    {
+      "id": "10.1016/j.bcp.2026.118770",
+      "title": "Stage-dependent PGK1-associated metabolic remodeling accompanies Z57346765-induced intestinal recovery after whole-abdominal irradiation.",
+      "journal": "",
+      "date": "2026-12-23",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234065/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.2174/0113895575509671261202112336",
+      "title": "Smart Biomaterial-derived Bioinks for 3D Bioprinted Biomimetic Skin Tissue Engineering: A Systematic Review.",
+      "journal": "",
+      "date": "2026-12-23",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237277/",
+      "topic": "3D bioprinting"
+    },
+    {
+      "id": "10.1126/scitranslmed.aeb6273",
+      "title": "Repurposing human mitochondrial translation components enables oral control of gene and cell therapies via a noncanonical amino acid.",
+      "journal": "",
+      "date": "2026-12-23",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233283/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1080/14728222.2026.2783886",
+      "title": "Preclinical models in myeloproliferative neoplasms: current state and future directions toward improved clinical translation.",
+      "journal": "",
+      "date": "2026-12-23",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222487/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1002/mco2.71208",
+      "title": "Organoid Transplantation: Potential Applications and Future Directions.",
+      "journal": "",
+      "date": "2026-12-23",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236579/",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1186/s13046-026-03891-4",
+      "title": "METTL14-mediated RNA methylation of IFT22 drives cilia changes and cetuximab resistance in colorectal cancer.",
+      "journal": "",
+      "date": "2026-12-23",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235440/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1097/cm9.0000000000004406",
+      "title": "Liver nirvana: Injury repair and regeneration led by bioengineering.",
+      "journal": "",
+      "date": "2026-12-23",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239637/",
+      "topic": "3D bioprinting"
+    },
+    {
+      "id": "10.64898/2026.12.22.775906",
+      "title": "GLP scaled-up 3D hydrogel technology provides transplant-ready high-quality islet mass with extended shelf-life while proactively adjusting the islet transcriptome",
+      "journal": "bioRxiv",
+      "date": "2026-12-23",
+      "type": "Preprint \u00b7 not peer reviewed",
+      "url": "https://doi.org/10.64898/2026.12.22.775906",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1158/1535-7163.mct-26-0042",
+      "title": "Dual RAF-dimer and MEK inhibition overcomes ERK reactivation in BRAF-mutant or ERK-dependent glioblastoma.",
+      "journal": "",
+      "date": "2026-12-23",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229641/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.64898/2026.12.22.776138",
+      "title": "Cyclin D1-driven transcriptional and chromatin remodeling defines a high-risk subgroup of t(11;14) multiple myeloma",
+      "journal": "bioRxiv",
+      "date": "2026-12-23",
+      "type": "Preprint \u00b7 not peer reviewed",
+      "url": "https://doi.org/10.64898/2026.12.22.776138",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1002/ccd.71124",
+      "title": "Cardiac Surgery and Interventional Cardiology in 2036 From Convergence to Specialization.",
+      "journal": "",
+      "date": "2026-12-23",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235529/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.3324/haematol.2026.301177",
+      "title": "AKT inhibition potentiates efficacy of BTK inhibitor and anti-CD20-based therapeutic regimens in preclinical models of activated B cell-diffuse large B cell lymphoma.",
+      "journal": "",
+      "date": "2026-12-23",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230963/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1158/0008-5472.can-26-1730",
+      "title": "A FOSL1/ESR1 Signature Reveals an ERK-Dependent Vulnerability in CDK4/6 Inhibitor-Resistant Breast Cancer.",
+      "journal": "",
+      "date": "2026-12-23",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43232953/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1002/adhm.72170",
+      "title": "3D Biofabrication of Peripheral Vascular Prostheses: Regulatory Challenges and Clinical Translation.",
+      "journal": "",
+      "date": "2026-12-23",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235587/",
+      "topic": "3D bioprinting"
+    },
+    {
+      "id": "10.1016/j.jss.2026.10.064",
+      "title": "Tissue Engineering Strategies for Regenerative Cutaneous Wound Healing.",
+      "journal": "",
+      "date": "2026-12-22",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227691/",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1016/j.freeradbiomed.2026.12.028",
+      "title": "Thioredoxin reductase 1 and NRH:Quinone oxidoreductase 2 as potential prognostic and therapeutic targets in breast cancer.",
+      "journal": "",
+      "date": "2026-12-22",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228058/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.64898/2026.12.21.775693",
+      "title": "T-type Calcium Channel Enhancer SAK3 Induces Oxidative and Nucleolar Stress in MCF7 Breast Cancer Cells",
+      "journal": "bioRxiv",
+      "date": "2026-12-22",
+      "type": "Preprint \u00b7 not peer reviewed",
+      "url": "https://doi.org/10.64898/2026.12.21.775693",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1002/smll.77148",
+      "title": "Structurally Instructive Hydrogels Promote Vascular Integration in Large-Volume Hydrogel Constructs.",
+      "journal": "",
+      "date": "2026-12-22",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226156/",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1021/acs.jmedchem.6c02396",
+      "title": "Stereochemistry-Dependent CRBN-GSPT1 Ternary Complex Formation Enables Potent GSPT1 Degradation.",
+      "journal": "",
+      "date": "2026-12-22",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226221/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1016/j.xpro.2026.105069",
+      "title": "Protocol for assessing efficacy and pharmacodynamic activity of ALDH1A3 inhibitors in an ALDH1A3-dependent mouse xenograft model.",
+      "journal": "",
+      "date": "2026-12-22",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43231589/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1021/jasms.6c00398",
+      "title": "Nanosurface-Assisted Immunoprecipitation Using Two Antibodies Enables Sensitive LC-MS/MS Detection of KRAS G12D in Plasma.",
+      "journal": "",
+      "date": "2026-12-22",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227297/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1016/j.trsl.2026.12.007",
+      "title": "NUAK2 Promotes Endometrial Cancer Progression and Modulates Macrophage Phagocytic Activity through YAP/TEAD1-Associated CD47 Regulation.",
+      "journal": "",
+      "date": "2026-12-22",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228037/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1097/cm9.0000000000004379",
+      "title": "Modified haploidentical CLL1-CD7 CAR-T cells engineered to eradicate AML cells and minimize the risk of host-versus-graft reaction by eliminating autologous T cells.",
+      "journal": "",
+      "date": "2026-12-22",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239636/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1080/15592294.2026.2771564",
+      "title": "METTL3-mediated NEK2 m&lt;sup&gt;6&lt;/sup&gt;A modification enhances epithelial-mesenchymal transition in colorectal cancer cells.",
+      "journal": "",
+      "date": "2026-12-22",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227208/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1177/19373384261517015",
+      "title": "Integration of Automated Gelatin Methacrylate Bioink Formulation to Enhance Extrusion Bioprinting.",
+      "journal": "",
+      "date": "2026-12-22",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229445/",
+      "topic": "3D bioprinting"
+    },
+    {
+      "id": "10.1088/1758-5090/aed252",
+      "title": "Gold nanofibers as scaffolds for neuron differentiation in a 3D microtissue.",
+      "journal": "",
+      "date": "2026-12-22",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227466/",
+      "topic": "3D bioprinting"
+    },
+    {
+      "id": "10.1016/j.ymthe.2026.12.022",
+      "title": "Genome segmentation of vesicular stomatitis virus minimizes neurotoxicity in oncolytic virotherapy.",
+      "journal": "",
+      "date": "2026-12-22",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229552/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1002/adhm.72162",
+      "title": "Functional Vascularization of Organoids: Vascular Identity, Perfusion, and Mechanical Cues.",
+      "journal": "",
+      "date": "2026-12-22",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229589/",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1002/adhm.72146",
+      "title": "Engineering Living Vascular Constructs in the Era of Smart Biofabrication and Artificial Intelligence.",
+      "journal": "",
+      "date": "2026-12-22",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229420/",
+      "topic": "3D bioprinting"
+    },
+    {
+      "id": "10.34133/bmr.0463",
+      "title": "Empowering Biofabrication with Decellularized Extracellular Matrix Bioinks and Artificial Intelligence.",
+      "journal": "",
+      "date": "2026-12-22",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229861/",
+      "topic": "3D bioprinting"
+    },
+    {
+      "id": "10.1016/j.brainres.2026.150693",
+      "title": "Characterization of human iPSC-derived Nogo-A knockout midbrain neurons.",
+      "journal": "",
+      "date": "2026-12-22",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228177/",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1002/nau.70579",
+      "title": "Autologous Slings for the Primary Treatment of Stress Urinary Incontinence.",
+      "journal": "",
+      "date": "2026-12-22",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226439/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.64898/2026.05.06.717945",
+      "title": "Albumin-Chaperoned NIR-II Nanofluorophores for Pan-Ovarian Cancer Imaging Across Multiscale Models",
+      "journal": "bioRxiv",
+      "date": "2026-12-22",
+      "type": "Preprint \u00b7 not peer reviewed",
+      "url": "https://doi.org/10.64898/2026.05.06.717945",
+      "topic": "3D bioprinting"
+    },
+    {
+      "id": "10.1016/j.ymthe.2026.12.015",
+      "title": "A small molecule activates mRNA m6A methylation and suppresses genome instability in vivo.",
+      "journal": "",
+      "date": "2026-12-22",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229556/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1088/1758-5090/aeb62e",
+      "title": "Versatile polyacrylamide/gum hybrid hydrogels for tunable mechanics and high-fidelity 3D extrusion printing.",
+      "journal": "",
+      "date": "2026-12-21",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42896579/",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1097/aco.0000000000001730",
+      "title": "Update in alternative donor strategies in heart and lung transplantation.",
+      "journal": "",
+      "date": "2026-12-21",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43063204/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1088/1748-605x/aed1c5",
+      "title": "Trabecular bone organoids: biomimetic features, design, and applications.",
+      "journal": "",
+      "date": "2026-12-21",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222845/",
+      "topic": "3D bioprinting"
+    },
+    {
+      "id": "10.1080/19490976.2026.2781017",
+      "title": "The micronutrient queuine inhibits colorectal cancer with &lt;i&gt;limosilactobacillus reuteri&lt;/i&gt;.",
+      "journal": "",
+      "date": "2026-12-21",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222063/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1186/s40164-026-00875-0",
+      "title": "PTEN loss sensitizes acute myeloid leukemia cells to venetoclax through reprogramming lipid metabolism.",
+      "journal": "",
+      "date": "2026-12-21",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224537/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1088/1758-5090/aed18b",
+      "title": "Osteogenic-immunomodulatory synergistic effect of platelet-rich plasma-derived exosome-functionalized 3D-bioprinted nanofibrous scaffolds for enhanced bone regeneration.",
+      "journal": "",
+      "date": "2026-12-21",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222745/",
+      "topic": "3D bioprinting"
+    },
+    {
+      "id": "10.1016/j.ejmech.2026.119630",
+      "title": "Novel erianin-urea derivatives: Design, synthesis, antiproliferative activity and associated microtubule disruption in SGC-7901\u202fcells.",
+      "journal": "",
+      "date": "2026-12-21",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240510/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1039/d6ay01972b",
+      "title": "LC-MS analysis of liver organoid culture media: method selection, matrix effects and quantitative interpretation.",
+      "journal": "",
+      "date": "2026-12-21",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222027/",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1002/smll.77117",
+      "title": "In Situ Blooming Microchannel Scaffolds Orchestrate Rapid-to-Sustained Endogenous Cell Recruitment for Accelerated Bone Regeneration.",
+      "journal": "",
+      "date": "2026-12-21",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224960/",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1136/gutjnl-2026-339262",
+      "title": "Identification and selective inhibition of patient-specific pathobionts in inflammatory bowel disease.",
+      "journal": "",
+      "date": "2026-12-21",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43020652/",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1136/gutjnl-2026-339604",
+      "title": "GPNMB&lt;sup&gt;+&lt;/sup&gt; fibroblasts crosstalk with gastric epithelium to activate a pro-stemness niche in gastric cancer through IGF1R/SRC/FOSL1 feedback loop.",
+      "journal": "",
+      "date": "2026-12-21",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43025988/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1002/adhm.72037",
+      "title": "Extended Perfused Culture of cm-Scale Endocrine Pancreatic Tissues Created Through Sacrificial Embedded Printing Into Alginate.",
+      "journal": "",
+      "date": "2026-12-21",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224825/",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1080/08820139.2026.2776180",
+      "title": "CREB1 Transcriptionally Activates WDR26 and Is Associated with Malignant Phenotypes and Immune Evasion in Ovarian Cancer.",
+      "journal": "",
+      "date": "2026-12-21",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43221826/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1002/med.70147",
+      "title": "Breaking Barriers: The Future of Cell Therapy Technologies for the Treatment of Liver Failure.",
+      "journal": "",
+      "date": "2026-12-21",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224862/",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1371/journal.pone.0364155",
+      "title": "ALDH18A1 promotes Ewing sarcoma via THBS1-dependent PI3K-Akt signaling.",
+      "journal": "",
+      "date": "2026-12-21",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222384/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.64898/2026.12.13.773180",
+      "title": "A single-molecule dual-mechanism payload: conjugation state from hidden variable to design variable in HER2-targeted degrader-antibody conjugates",
+      "journal": "bioRxiv",
+      "date": "2026-12-21",
+      "type": "Preprint \u00b7 not peer reviewed",
+      "url": "https://doi.org/10.64898/2026.12.13.773180",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1080/15384047.2026.2774552",
+      "title": "A four-gene signature predicts response to TTK inhibition and taxane therapy in breast cancer.",
+      "journal": "",
+      "date": "2026-12-21",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222661/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.64898/2026.12.12.773424",
+      "title": "Organoid-learned inference of microenvironment states reveals niche-directed therapeutic vulnerabilities",
+      "journal": "bioRxiv",
+      "date": "2026-12-20",
+      "type": "Preprint \u00b7 not peer reviewed",
+      "url": "https://doi.org/10.64898/2026.12.12.773424",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1186/s13046-026-03887-0",
+      "title": "NEK2-mediated phosphorylation stabilizes E2F1 to drive bladder cancer progression and chemoresistance.",
+      "journal": "",
+      "date": "2026-12-20",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218536/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1016/j.jare.2026.12.014",
+      "title": "Elucidation of distinct molecular pathway and discovery of clinically relevant targets to diagnose and treat uterine leiomyosarcoma.",
+      "journal": "",
+      "date": "2026-12-20",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217954/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1016/j.drup.2026.101528",
+      "title": "Dual-targeted mitochondria-endoplasmic reticulum strategy for synergistic immunogenic cell death with immune checkpoint blockade to amplify breast cancer immunotherapy.",
+      "journal": "",
+      "date": "2026-12-20",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240226/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1016/j.phrs.2026.109847",
+      "title": "SUMOylation-primed ubiquitination of HSP70 triggered by GK-induced TFEB activation suppresses M2 macrophage mediated NSCLC progression.",
+      "journal": "",
+      "date": "2026-12-19",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216701/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1016/j.jconrel.2026.115654",
+      "title": "Programmable DNA nanocage-proteolysis targeting chimera prodrug platform for spatiotemporally controlled on-demand protein degradation therapy.",
+      "journal": "",
+      "date": "2026-12-19",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216690/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1016/j.bmcl.2026.130845",
+      "title": "Norbornene hydrophobic tagging converts tazemetostat into an EZH2 degrader for triple-negative breast cancer.",
+      "journal": "",
+      "date": "2026-12-19",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216646/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1016/j.celrep.2026.118526",
+      "title": "NSUN2-mediated m5C methylation enhances IARS2 mRNA stability through YBX1 to promote temozolomide resistance in glioblastoma.",
+      "journal": "",
+      "date": "2026-12-19",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216121/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1016/j.biopha.2026.120136",
+      "title": "Comparative phenotypic and functional analysis of HER2- and NKG2D-based CAR-T cells in synovial sarcoma.",
+      "journal": "",
+      "date": "2026-12-19",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216341/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.3390/dj14120844",
+      "title": "Bone Replacement Grafts in Periodontal Regeneration: Biologically Active Materials or Space-Maintaining Scaffolds? A Critical Narrative Review.",
+      "journal": "",
+      "date": "2026-12-19",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237753/",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.1016/j.ecoenv.2026.121197",
+      "title": "6:2 Cl-PFESA promotes malignant phenotypes and activates PI3K/AKT signaling in prostate cancer models: Attenuation by 6-shogaol.",
+      "journal": "",
+      "date": "2026-12-19",
+      "type": "PubMed indexed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216446/",
+      "topic": "Xenotransplantation"
+    }
+  ]
+}
