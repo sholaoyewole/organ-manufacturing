@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Track the evidence behind scalable, transplantable organs.">
+<title>Organ Manufacturing Science Brief</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap masthead"><a href="./">Organ Manufacturing</a><span>Science Brief</span></div></header>
+<main class="wrap">
+<section class="hero">
+<h1>The science of building organs.</h1>
+<p>Research on xenotransplantation, 3D bioprinting, and regenerative medicine, with a focus on what could reach patients at scale.</p>
+</section>
+<section aria-labelledby="brief-title">
+<div class="section-title"><h2 id="brief-title">Science brief</h2><span>Verified sources and evidence</span></div>
+<div id="brief" class="cards" aria-live="polite"></div>
+<button id="older" type="button" hidden>Show earlier findings</button>
+</section>
+<section aria-labelledby="feed-title">
+<div class="section-title"><h2 id="feed-title">Daily research feed</h2><span id="status" role="status">Loading research feed…</span></div>
+<p class="description">New publications indexed by PubMed and preprints posted to bioRxiv. Research feed entries are selected by topic and linked to their sources.</p>
+<div class="filters">
+<label>Topic<select id="topic"><option value="">All topics</option><option>Xenotransplantation</option><option>3D bioprinting</option><option>Regenerative medicine</option></select></label>
+<label>Search<input type="search" id="search" placeholder="Title or journal"></label>
+</div>
+<div id="feed" class="feed" aria-live="polite"></div>
+</section>
+</main>
+<footer class="wrap">Organ Manufacturing Science Brief</footer>
+</body>
+</html>
