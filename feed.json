@@ -1,7 +1,16 @@
 {
   "version": 2,
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "items": [
+    {
+      "id": "10.1152/ajpcell.90093.2026",
+      "title": "Pancreatic polypeptide promotes islet angiogenesis through Y4 receptor-dependent activation of vascular cells.",
+      "journal": "",
+      "date": "2026-12-25",
+      "type": "PubMed indexed",
+      "url": "https://doi.org/10.1152/ajpcell.90093.2026",
+      "topic": "Regenerative medicine"
+    },
     {
       "id": "10.1016/j.ajt.2026.12.015",
       "title": "Spermidine increases thymic cellularity and improves anti-CD45RB/anti-CD40L-induced islet allograft survival in aged mice.",
