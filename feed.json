@@ -1,7 +1,25 @@
 {
   "version": 2,
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "items": [
+    {
+      "id": "10.64898/2026.12.28.777081",
+      "title": "Out of breath: overcoming oxygen depletion in high-cell-density volumetric bioprinting",
+      "journal": "bioRxiv",
+      "date": "2026-12-28",
+      "type": "Preprint \u00b7 not peer reviewed",
+      "url": "https://doi.org/10.64898/2026.12.28.777081",
+      "topic": "3D bioprinting"
+    },
+    {
+      "id": "10.64898/2026.12.17.774789",
+      "title": "Function of encapsulated rat islets in sulfated and intermediate G alginate in diabetic immunocompetent and immunodeficient mice",
+      "journal": "bioRxiv",
+      "date": "2026-12-27",
+      "type": "Preprint \u00b7 not peer reviewed",
+      "url": "https://doi.org/10.64898/2026.12.17.774789",
+      "topic": "Regenerative medicine"
+    },
     {
       "id": "10.1152/ajpcell.90093.2026",
       "title": "Pancreatic polypeptide promotes islet angiogenesis through Y4 receptor-dependent activation of vascular cells.",
