@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "items": [
     {
       "id": "10.64898/2026.12.28.777081",
@@ -10,6 +10,15 @@
       "type": "Preprint \u00b7 not peer reviewed",
       "url": "https://doi.org/10.64898/2026.12.28.777081",
       "topic": "3D bioprinting"
+    },
+    {
+      "id": "10.1111/bioe.70225",
+      "title": "Genetic Pain Disenhancement and Xenotransplantation. Empirical and Ethical Considerations.",
+      "journal": "",
+      "date": "2026-12-27",
+      "type": "PubMed indexed",
+      "url": "https://doi.org/10.1111/bioe.70225",
+      "topic": "Xenotransplantation"
     },
     {
       "id": "10.64898/2026.12.17.774789",
