@@ -2,8 +2,10 @@
 from html import unescape
 import json
 import re
+import time
 from datetime import date, timedelta, datetime, timezone
 from pathlib import Path
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -36,10 +38,24 @@ QUERY = (
 )
 
 
-def get_json(url):
-    request = Request(url, headers={"User-Agent": "OrganManufacturingScienceBrief/1.0"})
-    with urlopen(request, timeout=45) as response:
-        return json.load(response)
+def get_json(url, attempts=4):
+    """Fetch JSON, retrying transient failures (429/5xx, timeouts) with backoff."""
+    for attempt in range(attempts):
+        request = Request(url, headers={"User-Agent": "OrganManufacturingScienceBrief/1.0"})
+        try:
+            with urlopen(request, timeout=45) as response:
+                return json.load(response)
+        except HTTPError as error:
+            if error.code != 429 and error.code < 500:
+                raise
+            last_error = error
+        except (URLError, TimeoutError) as error:
+            last_error = error
+        if attempt < attempts - 1:
+            wait = 5 * (3 ** attempt)  # 5s, 15s, 45s
+            print(f"WARNING: {url} failed ({last_error}); retrying in {wait}s")
+            time.sleep(wait)
+    raise last_error
 
 
 def classify(title, abstract):
@@ -120,16 +136,23 @@ def collect(collectors, end):
     if previous["checked"]:
         last_check = date.fromisoformat(previous["checked"])
         start = max(cutoff, min(start, last_check - timedelta(days=1)))
+    succeeded = 0
     for collector in collectors:
-        for record in collector(start, end):
-            record["title"] = re.sub(r"</?[a-zA-Z][^>]*>", "", unescape(record["title"]))
-            category = classify(record["title"], record.pop("abstract"))
-            if category and record["title"].strip() and str(cutoff) <= record["date"] <= str(end):
-                item_id = record["id"].lower()
-                record["id"] = item_id
-                record["topic"] = category
-                if item_id not in items or items[item_id]["date"] <= record["date"]:
-                    items[item_id] = record
+        try:
+            for record in collector(start, end):
+                record["title"] = re.sub(r"</?[a-zA-Z][^>]*>", "", unescape(record["title"]))
+                category = classify(record["title"], record.pop("abstract"))
+                if category and record["title"].strip() and str(cutoff) <= record["date"] <= str(end):
+                    item_id = record["id"].lower()
+                    record["id"] = item_id
+                    record["topic"] = category
+                    if item_id not in items or items[item_id]["date"] <= record["date"]:
+                        items[item_id] = record
+            succeeded += 1
+        except Exception as error:  # one dead source must not kill the whole feed
+            print(f"WARNING: {collector.__name__} failed, skipping it this run: {error}")
+    if not succeeded:
+        raise RuntimeError("All sources failed; feed left unchanged")
     ordered = sorted(items.values(), key=lambda item: (item["date"], item["title"]), reverse=True)
     temp = FEED.with_suffix(".tmp")
     temp.write_text(json.dumps({"version": FEED_VERSION, "checked": str(end), "items": ordered}, indent=2) + "\n")
