@@ -21,6 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Refresh publications
+        if: github.event_name != 'push'
         run: python3 update_feed.py
       - name: Save research feed
         run: |
