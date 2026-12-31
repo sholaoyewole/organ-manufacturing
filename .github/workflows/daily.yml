@@ -3,7 +3,7 @@ name: Refresh and publish research feed
 on:
   push:
     branches: [main]
-    paths: ['index.html', 'style.css', 'app.js', 'briefs.json', 'update_feed.py', '.github/workflows/daily.yml']
+    paths: ['CNAME', 'index.html', 'style.css', 'app.js', 'briefs.json', 'update_feed.py', '.github/workflows/daily.yml']
   schedule:
     - cron: '17 13 * * *'
   workflow_dispatch:
@@ -35,7 +35,7 @@ jobs:
       - name: Prepare public files
         run: |
           mkdir public
-          cp index.html style.css app.js briefs.json feed.json public/
+          cp index.html style.css app.js briefs.json feed.json CNAME public/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
