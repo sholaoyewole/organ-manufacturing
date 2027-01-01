@@ -1,7 +1,97 @@
 {
   "version": 2,
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "items": [
+    {
+      "id": "10.1007/7651_2025_684",
+      "title": "Transcription Factor Driven Generation of Vascular Organoids from Induced Pluripotent Stem Cells.",
+      "journal": "",
+      "date": "2027-01-01",
+      "type": "PubMed indexed",
+      "url": "https://doi.org/10.1007/7651_2025_684",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1007/7651_2024_583",
+      "title": "The Potential of Hair-Follicle-Associated Pluripotent (HAP) Stem Cells for Regenerative Medicine.",
+      "journal": "",
+      "date": "2027-01-01",
+      "type": "PubMed indexed",
+      "url": "https://doi.org/10.1007/7651_2024_583",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1007/7651_2024_603",
+      "title": "Reproducible, Scale-Up Production of Human Liver Organoids (HLOs) on a Pillar Plate Platform via Microarray 3D Bioprinting.",
+      "journal": "",
+      "date": "2027-01-01",
+      "type": "PubMed indexed",
+      "url": "https://doi.org/10.1007/7651_2024_603",
+      "topic": "3D bioprinting"
+    },
+    {
+      "id": "10.2337/db26-0360",
+      "title": "Imeglimin Protects Islets From Hypoxia via Mitochondrial Preservation and ROS Reduction, Improving Early Graft Survival.",
+      "journal": "",
+      "date": "2027-01-01",
+      "type": "PubMed indexed",
+      "url": "https://doi.org/10.2337/db26-0360",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1007/7651_2024_601",
+      "title": "Functional Imaging Methods for Investigating 3D Choroid Plexus Organoids.",
+      "journal": "",
+      "date": "2027-01-01",
+      "type": "PubMed indexed",
+      "url": "https://doi.org/10.1007/7651_2024_601",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1007/7651_2025_670",
+      "title": "Differentiation of Human Lung Organoids from Induced Pluripotent Stem Cells Using a Stirred-Tank Bioreactor.",
+      "journal": "",
+      "date": "2027-01-01",
+      "type": "PubMed indexed",
+      "url": "https://doi.org/10.1007/7651_2025_670",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1111/xen.70191",
+      "title": "Decoding Cross-Species Interactions Between Porcine Renal Endothelial Cells and Host Macrophages in Kidney Xenografts.",
+      "journal": "",
+      "date": "2027-01-01",
+      "type": "PubMed indexed",
+      "url": "https://doi.org/10.1111/xen.70191",
+      "topic": "Xenotransplantation"
+    },
+    {
+      "id": "10.2337/db26-0373",
+      "title": "Cotransplantation With Human AAT-MSCs Enhances Human Islet Graft Survival in Humanized Mice by Modulating B- and T-Cell Responses.",
+      "journal": "",
+      "date": "2027-01-01",
+      "type": "PubMed indexed",
+      "url": "https://doi.org/10.2337/db26-0373",
+      "topic": "Regenerative medicine"
+    },
+    {
+      "id": "10.1002/mabi.70297",
+      "title": "Alginate Di-Aldehyde (ADA) Microspheres as Calcium Carriers for Effective Pre-Crosslinking of ADA-GEL Bioinks.",
+      "journal": "",
+      "date": "2027-01-01",
+      "type": "PubMed indexed",
+      "url": "https://doi.org/10.1002/mabi.70297",
+      "topic": "3D bioprinting"
+    },
+    {
+      "id": "10.1177/19373368261516991",
+      "title": "Vascularized and Immunocompetent Skin Organoids for Disease Modeling. ",
+      "journal": "",
+      "date": "2026-12-31",
+      "type": "PubMed indexed",
+      "url": "https://doi.org/10.1177/19373368261516991",
+      "topic": "Regenerative medicine"
+    },
     {
       "id": "10.64898/2026.12.21.775928",
       "title": "Serotonergic Cells in Stem Cell-Derived Islets Are Transcriptionally Distinct from Intestinal Enterochromaffin Cells",
@@ -13,7 +103,7 @@
     },
     {
       "id": "10.1002/adma.76321",
-      "title": "Rapid Biofabrication of Structured Anisotropic Tissues by Fluid Shear-Aligned Spinodal Phase Separation. ",
+      "title": "Rapid Biofabrication of Structured Anisotropic Tissues by Fluid Shear-Aligned Spinodal Phase Separation.",
       "journal": "",
       "date": "2026-12-30",
       "type": "PubMed indexed",
@@ -22,7 +112,7 @@
     },
     {
       "id": "10.1021/acsabm.6c02061",
-      "title": "Programming Hydrogels across Length Scales through Bioorthogonal Chemistry, Biofabrication, and Computational Design. ",
+      "title": "Programming Hydrogels across Length Scales through Bioorthogonal Chemistry, Biofabrication, and Computational Design.",
       "journal": "",
       "date": "2026-12-30",
       "type": "PubMed indexed",
