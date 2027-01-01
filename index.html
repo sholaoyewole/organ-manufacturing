@@ -108,6 +108,18 @@
  .selected-brief h3{font-size:1.55rem}
 }
 .covers{pointer-events:none}.cover{pointer-events:auto}
+
+/* Match the reading sleeve to the selected album's exact dimensions. */
+.intro h1{font-size:clamp(2rem,min(4.5vw,6svh),3.5rem);white-space:nowrap;line-height:1.1}
+.intro>p:last-child{white-space:nowrap;font-size:clamp(.6rem,2.65vw,1rem);margin:.6rem auto .25rem}
+.selected-brief{width:min(100%,var(--album-width,19rem));height:calc(var(--album-width,19rem)*1.22);max-height:none;aspect-ratio:1 / 1.22;justify-self:center;align-self:start;margin-top:.5rem;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#8ae4df66 #101b25;padding:1.1rem;border:1px solid #61758266;border-radius:3px;background:linear-gradient(145deg,#192b38,#101822 65%,#152231);box-shadow:0 24px 44px #0006}
+.selected-brief .meta{font-size:.75rem;line-height:1.45;margin-bottom:.75rem}
+.selected-brief h3{font-size:1.4rem;line-height:1.15;margin:.5rem 0 1rem}
+.selected-brief .detail-grid p{font-size:.9375rem;line-height:1.5}
+.selected-brief .detail-label{font-size:.7rem}
+.selected-brief .source-link{font-size:.875rem}
+@media(max-width:959px){.selected-brief{margin-top:0;border:1px solid #61758266;max-width:100%;overflow:auto}}
+@media(min-width:960px) and (max-height:700px){.selected-brief{padding:1rem}.selected-brief h3{font-size:1.25rem}}
 </style>
 
 </head>
@@ -117,7 +129,7 @@
 <main>
 <section id="featured" class="showcase" aria-labelledby="brief-title">
 <div class="opening-screen">
-<div class="intro wrap"><p class="eyebrow">THE SCIENCE BRIEF</p><h1 id="brief-title"><span>The next frontier.</span><em>One discovery at a time.</em></h1><p>Explore the evidence behind scalable, transplantable organs.</p></div>
+<div class="intro wrap"><h1 id="brief-title">The next frontier.</h1><p>Explore the evidence behind scalable, transplantable organs.</p></div>
 <div class="feature-layout wrap">
 <div id="brief" class="selected-brief" aria-live="polite" aria-label="Selected article preview" tabindex="-1"></div>
 <div class="cover-stage">
@@ -131,7 +143,7 @@
 <section id="research" class="wrap research" aria-labelledby="feed-title"><div class="section-title"><div><p class="eyebrow">THE RESEARCH LIBRARY</p><h2 id="feed-title">Follow the evidence.</h2></div><span id="status" role="status">Loading research feed…</span></div>
 <p class="description">Publications indexed by PubMed and preprints posted to bioRxiv. Topic selection does not establish study quality; consult the original source.</p>
 <div class="filters"><label>Topic<select id="topic"><option value="">All topics</option><option>Xenotransplantation</option><option>3D bioprinting</option><option>Regenerative medicine</option></select></label><label class="search-label">Search<input type="search" id="search" placeholder="Title or journal"></label></div><div id="feed" class="feed" aria-live="polite"></div></section>
-</main><footer class="wrap"><span>Organ Manufacturing Science Brief</span><a href="#featured">Back to featured research</a></footer>
+</main><footer class="wrap"><span>Shola Oyewole, <a href="mailto:Shola@Shola.ai">Shola@Shola.ai</a></span><a href="#featured">Back to featured research</a></footer>
 <script>
 const brief = document.querySelector('#brief');
 const feed = document.querySelector('#feed');
@@ -158,7 +170,7 @@ readJSON('briefs.json').then(items=>{
  const indicators=items.map((item,i)=>{const b=element('button','','dot');b.type='button';b.setAttribute('aria-label','Show science brief '+(i+1)+': '+item.title);b.addEventListener('click',()=>select(i));return b;});
  covers.replaceChildren(...buttons);dots.replaceChildren(...indicators);
  function select(index){active=(index+items.length)%items.length;layout();detail(items[active]);position.textContent=(active+1)+' / '+items.length+' · '+items[active].topic;}
- function layout(progress=0){const width=buttons[0].offsetWidth;buttons.forEach((button,i)=>{let distance=i-active;if(distance>items.length/2)distance-=items.length;if(distance < -items.length/2)distance+=items.length;distance-=progress;const abs=Math.abs(distance);const x=distance*width*.67;const z=-abs*95;const angle=Math.max(-35,Math.min(35,-distance*35));button.style.transform='translateX(calc(-50% + '+x+'px)) translateZ('+z+'px) rotateY('+angle+'deg)';button.style.opacity=abs>2?'0':String(1-Math.min(abs,1)*.35);button.style.visibility=abs>2?'hidden':'visible';button.style.zIndex=String(Math.round(10-abs));button.classList.toggle('active',i===active);button.setAttribute('aria-current',String(i===active));button.tabIndex=abs>2?-1:0;indicators[i].setAttribute('aria-current',String(i===active));});}
+ function layout(progress=0){const width=buttons[0].offsetWidth;brief.style.setProperty('--album-width',width+'px');buttons.forEach((button,i)=>{let distance=i-active;if(distance>items.length/2)distance-=items.length;if(distance < -items.length/2)distance+=items.length;distance-=progress;const abs=Math.abs(distance);const x=distance*width*.67;const z=-abs*95;const angle=Math.max(-35,Math.min(35,-distance*35));button.style.transform='translateX(calc(-50% + '+x+'px)) translateZ('+z+'px) rotateY('+angle+'deg)';button.style.opacity=abs>2?'0':String(1-Math.min(abs,1)*.35);button.style.visibility=abs>2?'hidden':'visible';button.style.zIndex=String(Math.round(10-abs));button.classList.toggle('active',i===active);button.setAttribute('aria-current',String(i===active));button.tabIndex=abs>2?-1:0;indicators[i].setAttribute('aria-current',String(i===active));});}
  previous.disabled=next.disabled=items.length<2;
  previous.addEventListener('click',()=>select(active-1));next.addEventListener('click',()=>select(active+1));
  carousel.addEventListener('keydown',event=>{if(event.ctrlKey||event.metaKey||event.altKey)return;if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();select(active+(event.key==='ArrowRight'?1:-1));}else if(event.key==='Home'||event.key==='End'){event.preventDefault();select(event.key==='Home'?0:items.length-1);}});
@@ -203,6 +215,7 @@ readJSON('feed.json').then(data=>{status.textContent=data.checked?'Last checked 
 
 </script>
 </body></html>
+
 
 
 
